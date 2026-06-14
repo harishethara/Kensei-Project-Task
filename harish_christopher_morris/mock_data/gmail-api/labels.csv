@@ -1,0 +1,3 @@
+id,name,type,messages_total,messages_unread,threads_total,threads_unread
+INBOX,INBOX,system,4,3,4,3
+Kitchen,Kitchen,user,2,1,2,1

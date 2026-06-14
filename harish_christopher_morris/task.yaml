@@ -1,0 +1,8 @@
+difficulty: hard
+modalities: [text, document, image, audio]
+l1: property_space
+l2: interior_design_renovation__with_gmail_apis
+task_type: multimodal_reconciliation
+required_apis: [gmail, google-drive]
+distractor_apis: [pinterest, instagram, dropbox, notion]
+
